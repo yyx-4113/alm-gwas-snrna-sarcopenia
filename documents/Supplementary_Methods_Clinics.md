@@ -64,6 +64,6 @@ Cell-type annotations were generated from the top-300 snRNA-seq per-cell-type si
 
 ### 2.15 Reproducibility and Code Availability
 
-All analysis scripts, configuration files and intermediate result tables are archived in a public repository with DOI https://doi.org/10.5281/zenodo.24943042 (GitHub mirror: https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia). Input datasets are referenced by GEO accession, GWAS Catalog study ID and ENCODE Portal experiment ID throughout the text.
+All analysis scripts, configuration files and intermediate result tables are archived in a public repository with DOI https://doi.org/10.5281/zenodo.24943041 (GitHub mirror: https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia). Input datasets are referenced by GEO accession, GWAS Catalog study ID and ENCODE Portal experiment ID throughout the text.
 
 #

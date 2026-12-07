@@ -48,4 +48,4 @@ Residual-based competitive tests remain significant for six sets, but the strict
 - `Rebuttal_AGG/P1_label_transfer_cluster_summary.csv`, `P1_label_transfer_ambient_cluster_summary.csv`, `P1_label_transfer_ambient_correlation.csv`, `P1_musc_marker_panel_query.csv`, `P1_musc_marker_panel_reference.csv`
 - `Rebuttal_AGG/P1_magma_style.py`, `P1_magma_style_nine.py`, `P1_gene_length_snp_density.csv`, `P1_top300_specificity_sets.csv`, `P1_magma_style_enrichment_nine.csv`
 - `Rebuttal_AGG/P1_junb_enrichment.py`, `P1_junb_case_overlaps.csv`, `P1_junb_enrichment_summary.csv`, `hg19ToHg38.over.chain.gz`
-- Reference inputs: GEO GSE143704 (`rawdata.txt.gz`, `metadata.txt.gz`), GSE167186 raw 10x matrices and annotated h5ad, GCST90000025_GRCh37.tsv, GENCODE v19 GTF, ENCODE JUNB peak files (accessions in Table S5).
+- Reference inputs: GEO GSE143704 (`rawdata.txt.gz`, `metadata.txt.gz`), GSE167186 raw 10x matrices and annotated h5ad, GCST90000025_GRCh37.tsv, GENCODE v19 GTF, ENCODE JUNB peak files (accessions in Table S5A).
