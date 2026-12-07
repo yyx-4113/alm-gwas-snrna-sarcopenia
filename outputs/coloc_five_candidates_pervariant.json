@@ -1,0 +1,67 @@
+{
+  "TMEM11": {
+    "gene": "TMEM11",
+    "ensembl": "ENSG00000178307",
+    "chrom": "17",
+    "n_eqtl": 4909,
+    "n_gwas_window": 22483,
+    "n_join": 3501,
+    "n_allele_unaligned": 116,
+    "ppH4_sd0.15": 0.021033,
+    "ppH3_sd0.15": 0.224009,
+    "ppH4_sd0.05": 0.046517,
+    "ppH3_sd0.05": 0.244968
+  },
+  "DDX42": {
+    "gene": "DDX42",
+    "ensembl": "ENSG00000198231",
+    "chrom": "17",
+    "n_eqtl": 5390,
+    "n_gwas_window": 22483,
+    "n_join": 4500,
+    "n_allele_unaligned": 10,
+    "ppH4_sd0.15": 1e-06,
+    "ppH3_sd0.15": 0.99999,
+    "ppH4_sd0.05": 4.2e-05,
+    "ppH3_sd0.05": 0.999594
+  },
+  "MAP1LC3A": {
+    "gene": "MAP1LC3A",
+    "ensembl": "ENSG00000101460",
+    "chrom": "20",
+    "n_eqtl": 4545,
+    "n_gwas_window": 15037,
+    "n_join": 4199,
+    "n_allele_unaligned": 11,
+    "ppH4_sd0.15": 0.0,
+    "ppH3_sd0.15": 0.999991,
+    "ppH4_sd0.05": 0.000148,
+    "ppH3_sd0.05": 0.997677
+  },
+  "UQCC1": {
+    "gene": "UQCC1",
+    "ensembl": "ENSG00000101019",
+    "chrom": "20",
+    "n_eqtl": 4881,
+    "n_gwas_window": 15037,
+    "n_join": 4435,
+    "n_allele_unaligned": 13,
+    "ppH4_sd0.15": 0.003784,
+    "ppH3_sd0.15": 0.996216,
+    "ppH4_sd0.05": 0.029461,
+    "ppH3_sd0.05": 0.970539
+  },
+  "RBM12": {
+    "gene": "RBM12",
+    "ensembl": "ENSG00000244462",
+    "chrom": "20",
+    "n_eqtl": 4860,
+    "n_gwas_window": 15037,
+    "n_join": 4365,
+    "n_allele_unaligned": 13,
+    "ppH4_sd0.15": 0.021728,
+    "ppH3_sd0.15": 0.258381,
+    "ppH4_sd0.05": 0.046375,
+    "ppH3_sd0.05": 0.283613
+  }
+}

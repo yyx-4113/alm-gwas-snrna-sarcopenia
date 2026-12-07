@@ -1,0 +1,40 @@
+{
+  "criterion": "nominal p<0.05; no gene survives BH FDR (min FDR=0.394)",
+  "n_degs": 833,
+  "n_up": 557,
+  "n_dn": 276,
+  "mapped_up": 510,
+  "mapped_dn": 239,
+  "tests": {
+    "aging_OldT1_vs_YoungT1": {
+      "n_up": 510,
+      "n_dn": 239,
+      "median_up": 0.0505,
+      "median_bg": -0.0129,
+      "median_dn": -0.0974,
+      "p_up": 4.881330403831056e-14,
+      "p_dn": 5.386547698317486e-09,
+      "signed_mean": 0.2136
+    },
+    "training_Old_T3_vs_T1": {
+      "n_up": 510,
+      "n_dn": 239,
+      "median_up": 0.0548,
+      "median_bg": -0.0124,
+      "median_dn": -0.0493,
+      "p_up": 0.9999998786138938,
+      "p_dn": 0.9975242225717285,
+      "signed_mean": 0.0958
+    },
+    "training_Young_T3_vs_T1": {
+      "n_up": 510,
+      "n_dn": 239,
+      "median_up": 0.0013,
+      "median_bg": 0.0106,
+      "median_dn": 0.0154,
+      "p_up": 0.1236210020725182,
+      "p_dn": 0.47802842921736743,
+      "signed_mean": -0.0068
+    }
+  }
+}

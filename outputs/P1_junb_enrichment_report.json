@@ -1,0 +1,17 @@
+{
+  "method": "MAF/local-SNP-density/annotation/chromosome matched controls (200 per case), GRCh37->GRCh38 liftOver, 19 JUNB conservative IDR peak sets",
+  "n_cases": 325,
+  "case_overlap_union": 11,
+  "case_overlap_hit": 3,
+  "control_rate_union": 0.01216923076923077,
+  "control_rate_hit": 0.0026,
+  "empirical_p_union": 0.046012269938650305,
+  "empirical_p_hit": 0.05521472392638037,
+  "interpretation": "Nominal enrichment across 17 usable JUNB peak sets (11/325 cases vs 1.22% matched control rate, OR 2.78, matched P=0.046); the specific A549+dex experiment set (3/325 vs 0.26%, P=0.055) is not significant at 0.05. Borderline, non-muscle, two peak files excluded: the chromatin claim remains unsupported.",
+  "n_peak_files_used": 17,
+  "n_peak_files_excluded_corrupt": [
+    "ENCFF185LJE.bed.gz",
+    "ENCFF570UKO.bed.gz"
+  ],
+  "n_cases_lifted": 325
+}

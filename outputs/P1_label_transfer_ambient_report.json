@@ -1,0 +1,176 @@
+{
+  "n_genes_kept": 640,
+  "naive_result": "all clusters assigned to Mature_skeletal_muscle (scRNA/snRNA platform artefact)",
+  "ambient_filtered_best_match": [
+    {
+      "query_type": "Adipocyte",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.6780102227927383
+    },
+    {
+      "query_type": "Endothelial",
+      "reference_class": "Platelet",
+      "spearman_rho": 0.8723357071941152
+    },
+    {
+      "query_type": "FAP",
+      "reference_class": "Fibroblast",
+      "spearman_rho": 0.7702262043053336
+    },
+    {
+      "query_type": "Fibroblast",
+      "reference_class": "Fibroblast",
+      "spearman_rho": 0.7719660410835872
+    },
+    {
+      "query_type": "Macrophage",
+      "reference_class": "Macrophage",
+      "spearman_rho": 0.6140846075424016
+    },
+    {
+      "query_type": "MuSC",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.74513591851266
+    },
+    {
+      "query_type": "SMC_Pericyte",
+      "reference_class": "Pericyte",
+      "spearman_rho": 0.7827347707121736
+    },
+    {
+      "query_type": "Schwann",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.6678933748392535
+    },
+    {
+      "query_type": "Tenocyte",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7256195518872701
+    }
+  ],
+  "ambient_filtered_summary": [
+    {
+      "query_type": "Adipocyte",
+      "n": 726,
+      "pct_MuSC": 2.62,
+      "pct_Mature_muscle": 92.7,
+      "pct_Fibroblast": 0.55,
+      "pct_SMC_Pericyte": 0.14,
+      "pct_Endothelial": 1.24,
+      "pct_Macrophage": 0.55,
+      "median_confidence": 0.986
+    },
+    {
+      "query_type": "Endothelial",
+      "n": 1491,
+      "pct_MuSC": 1.61,
+      "pct_Mature_muscle": 57.95,
+      "pct_Fibroblast": 0.4,
+      "pct_SMC_Pericyte": 5.84,
+      "pct_Endothelial": 6.77,
+      "pct_Macrophage": 0.67,
+      "median_confidence": 0.977
+    },
+    {
+      "query_type": "FAP",
+      "n": 660,
+      "pct_MuSC": 2.27,
+      "pct_Mature_muscle": 69.7,
+      "pct_Fibroblast": 19.09,
+      "pct_SMC_Pericyte": 0,
+      "pct_Endothelial": 0.3,
+      "pct_Macrophage": 0.76,
+      "median_confidence": 0.9586
+    },
+    {
+      "query_type": "Fibroblast",
+      "n": 5677,
+      "pct_MuSC": 8.4,
+      "pct_Mature_muscle": 71.85,
+      "pct_Fibroblast": 13.35,
+      "pct_SMC_Pericyte": 0.51,
+      "pct_Endothelial": 0.28,
+      "pct_Macrophage": 1.14,
+      "median_confidence": 0.9695
+    },
+    {
+      "query_type": "Macrophage",
+      "n": 872,
+      "pct_MuSC": 1.72,
+      "pct_Mature_muscle": 89.91,
+      "pct_Fibroblast": 0,
+      "pct_SMC_Pericyte": 0,
+      "pct_Endothelial": 0.11,
+      "pct_Macrophage": 7.34,
+      "median_confidence": 0.9856
+    },
+    {
+      "query_type": "MuSC",
+      "n": 30567,
+      "pct_MuSC": 2.08,
+      "pct_Mature_muscle": 97.06,
+      "pct_Fibroblast": 0.15,
+      "pct_SMC_Pericyte": 0.0,
+      "pct_Endothelial": 0.06,
+      "pct_Macrophage": 0.18,
+      "median_confidence": 0.9881
+    },
+    {
+      "query_type": "SMC_Pericyte",
+      "n": 2320,
+      "pct_MuSC": 33.36,
+      "pct_Mature_muscle": 53.88,
+      "pct_Fibroblast": 0.95,
+      "pct_SMC_Pericyte": 8.41,
+      "pct_Endothelial": 0.43,
+      "pct_Macrophage": 0.13,
+      "median_confidence": 0.9898
+    },
+    {
+      "query_type": "Schwann",
+      "n": 1048,
+      "pct_MuSC": 2.86,
+      "pct_Mature_muscle": 93.89,
+      "pct_Fibroblast": 0.38,
+      "pct_SMC_Pericyte": 0,
+      "pct_Endothelial": 0.38,
+      "pct_Macrophage": 1.05,
+      "median_confidence": 0.9842
+    },
+    {
+      "query_type": "Tenocyte",
+      "n": 1580,
+      "pct_MuSC": 5.06,
+      "pct_Mature_muscle": 85.95,
+      "pct_Fibroblast": 4.68,
+      "pct_SMC_Pericyte": 0,
+      "pct_Endothelial": 0.19,
+      "pct_Macrophage": 1.08,
+      "median_confidence": 0.9735
+    }
+  ],
+  "musc_panel_query": {
+    "Adipocyte": 0.01307110209017992,
+    "Endothelial": 0.019443511962890625,
+    "FAP": 0.01922040805220604,
+    "Fibroblast": 0.07010650634765625,
+    "Macrophage": 0.004151768516749144,
+    "MuSC": 0.021926220506429672,
+    "SMC_Pericyte": 0.014110910706222057,
+    "Schwann": 0.024267494678497314,
+    "Tenocyte": 0.02660241723060608
+  },
+  "musc_panel_reference": {
+    "Adipocyte": 0.13695845007896423,
+    "Endothelial": 0.09358278661966324,
+    "Erythroblast": 0.0,
+    "Fibroblast": 0.06400278210639954,
+    "Lymphoid": 0.03187946230173111,
+    "Macrophage": 0.027052566409111023,
+    "Mature_skeletal_muscle": 0.07421835511922836,
+    "MuSC": 0.7348132133483887,
+    "Pericyte": 0.015899907797574997,
+    "Platelet": 0.029802775010466576
+  },
+  "interpretation": "Naive cross-platform label transfer is invalid; even after ambient filtering the dominant cluster does not resolve to the reference MuSC class, so the deposited MuSC label remains an annotation assumption, not a validated identity."
+}

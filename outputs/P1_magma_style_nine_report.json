@@ -1,0 +1,123 @@
+{
+  "method": "MAGMA-style length/SNP-density-adjusted gene-property regression + decile-matched permutation (5,000); nine-population top-300 specificity sets",
+  "results": [
+    {
+      "cell_type": "Fibroblast",
+      "n_genes": 300,
+      "original_p": 0.0001206546903663,
+      "reproduced_p": 1.4312984763497235e-05,
+      "adj_mean_residual": 0.6761,
+      "adj_p": 1.85601516831741e-05,
+      "matched_perm_p": 0.15396920615876825,
+      "matched_null_mean": -0.0182,
+      "q_reproduced_p": 2.978088153062493e-07,
+      "q_adj_p": 0.0001670413651485669,
+      "q_matched_perm_p": 0.4877024595080984
+    },
+    {
+      "cell_type": "SMC_Pericyte",
+      "n_genes": 300,
+      "original_p": 1.3676031952414574e-07,
+      "reproduced_p": 3.308986836736103e-08,
+      "adj_mean_residual": 0.9347,
+      "adj_p": 7.912126388738848e-05,
+      "matched_perm_p": 0.17436512697460507,
+      "matched_null_mean": 0.2941,
+      "q_reproduced_p": 2.978088153062493e-07,
+      "q_adj_p": 0.0002414560597205087,
+      "q_matched_perm_p": 0.4877024595080984
+    },
+    {
+      "cell_type": "FAP",
+      "n_genes": 300,
+      "original_p": 0.0001061807603525,
+      "reproduced_p": 3.50116125655695e-05,
+      "adj_mean_residual": 0.2812,
+      "adj_p": 8.048535324016956e-05,
+      "matched_perm_p": 0.21675664867026595,
+      "matched_null_mean": -0.2123,
+      "q_reproduced_p": 2.7920028471030225e-06,
+      "q_adj_p": 0.0002414560597205087,
+      "q_matched_perm_p": 0.4877024595080984
+    },
+    {
+      "cell_type": "MuSC",
+      "n_genes": 300,
+      "original_p": 3.001444991961955e-07,
+      "reproduced_p": 6.20445077134005e-07,
+      "adj_mean_residual": 0.8292,
+      "adj_p": 0.00025124016041838107,
+      "matched_perm_p": 0.1885622875424915,
+      "matched_null_mean": 0.2126,
+      "q_reproduced_p": 2.7920028471030225e-06,
+      "q_adj_p": 0.0005652903609413574,
+      "q_matched_perm_p": 0.5656868626274745
+    },
+    {
+      "cell_type": "Tenocyte",
+      "n_genes": 300,
+      "original_p": 0.0006503897691187,
+      "reproduced_p": 0.0006935379205834161,
+      "adj_mean_residual": -0.0739,
+      "adj_p": 0.0029319671513328453,
+      "matched_perm_p": 0.4505098980203959,
+      "matched_null_mean": -0.0868,
+      "q_reproduced_p": 0.0012483682570501489,
+      "q_adj_p": 0.0052775408723991215,
+      "q_matched_perm_p": 0.5728854229154169
+    },
+    {
+      "cell_type": "Endothelial",
+      "n_genes": 300,
+      "original_p": 0.002294500612129,
+      "reproduced_p": 0.0016225808841054928,
+      "adj_mean_residual": 0.8281,
+      "adj_p": 0.005124421266040239,
+      "matched_perm_p": 0.3333333333333333,
+      "matched_null_mean": 0.5838,
+      "q_reproduced_p": 0.002433871326158239,
+      "q_adj_p": 0.007686631899060358,
+      "q_matched_perm_p": 0.5728854229154169
+    },
+    {
+      "cell_type": "Macrophage",
+      "n_genes": 300,
+      "original_p": 0.0041532712372485,
+      "reproduced_p": 0.0047693015974759135,
+      "adj_mean_residual": 0.2649,
+      "adj_p": 0.12164327483142551,
+      "matched_perm_p": 0.38192361527694463,
+      "matched_null_mean": 0.1127,
+      "q_reproduced_p": 0.0061319591967547455,
+      "q_adj_p": 0.1563984962118328,
+      "q_matched_perm_p": 0.5728854229154169
+    },
+    {
+      "cell_type": "Adipocyte",
+      "n_genes": 300,
+      "original_p": 0.02952518783917,
+      "reproduced_p": 0.05325953555502004,
+      "adj_mean_residual": -0.5025,
+      "adj_p": 0.24007251228916743,
+      "matched_perm_p": 0.709258148370326,
+      "matched_null_mean": -0.0971,
+      "q_reproduced_p": 0.05991697749939755,
+      "q_adj_p": 0.2700815763253134,
+      "q_matched_perm_p": 0.7979154169166167
+    },
+    {
+      "cell_type": "Schwann",
+      "n_genes": 300,
+      "original_p": 0.1190626039485081,
+      "reproduced_p": 0.16222362967962323,
+      "adj_mean_residual": -0.8154,
+      "adj_p": 0.7087538543053384,
+      "matched_perm_p": 0.8918216356728654,
+      "matched_null_mean": 0.0165,
+      "q_reproduced_p": 0.16222362967962323,
+      "q_adj_p": 0.7087538543053384,
+      "q_matched_perm_p": 0.8918216356728654
+    }
+  ],
+  "note": "Proxy only; official MAGMA binary/CELLEX unavailable (no R interpreter)."
+}

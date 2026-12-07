@@ -1,0 +1,176 @@
+{
+  "reference": "GSE143704 / De Micheli 2020, 16 annotated classes, QC-filtered",
+  "query": "GSE167186 reprocessed snRNA, 44,941 nuclei, raw 10x matrices",
+  "n_shared_genes": 17026,
+  "n_shared_hvg": 669,
+  "pseudobulk_best_match": [
+    {
+      "query_type": "Adipocyte",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7060315895169557
+    },
+    {
+      "query_type": "Endothelial",
+      "reference_class": "Platelet",
+      "spearman_rho": 0.7980673161355664
+    },
+    {
+      "query_type": "FAP",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7422989219351196
+    },
+    {
+      "query_type": "Fibroblast",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7742351316495061
+    },
+    {
+      "query_type": "Macrophage",
+      "reference_class": "Macrophage",
+      "spearman_rho": 0.5101279642007529
+    },
+    {
+      "query_type": "MuSC",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7684388078708788
+    },
+    {
+      "query_type": "SMC_Pericyte",
+      "reference_class": "Pericyte",
+      "spearman_rho": 0.6937687448765425
+    },
+    {
+      "query_type": "Schwann",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.698652729005955
+    },
+    {
+      "query_type": "Tenocyte",
+      "reference_class": "Mature_skeletal_muscle",
+      "spearman_rho": 0.7438870827150972
+    }
+  ],
+  "dominant_cluster_vs_reference": {
+    "Adipocyte": 0.433790737610046,
+    "Endothelial": 0.41010539489615405,
+    "Erythroblast": 0.09507016373291026,
+    "Fibroblast": 0.47580301041023204,
+    "Lymphoid": 0.1432009064042042,
+    "Macrophage": 0.12536988739782648,
+    "Mature_skeletal_muscle": 0.7684388078708788,
+    "MuSC": 0.5393062023746614,
+    "Pericyte": 0.3826104574340109,
+    "Platelet": 0.44230372968136794
+  },
+  "cell_level_summary": [
+    {
+      "query_type": "Adipocyte",
+      "n": 726,
+      "pct_MuSC": 6.34,
+      "pct_Mature_muscle": 89.67,
+      "pct_Fibroblast": 1.65,
+      "pct_SMC_Pericyte": 0.0,
+      "pct_Endothelial": 0.41,
+      "pct_Macrophage": 0.41,
+      "pct_Other": 1.52,
+      "median_confidence": 0.9983
+    },
+    {
+      "query_type": "Endothelial",
+      "n": 1491,
+      "pct_MuSC": 2.95,
+      "pct_Mature_muscle": 61.84,
+      "pct_Fibroblast": 0.87,
+      "pct_SMC_Pericyte": 4.69,
+      "pct_Endothelial": 3.55,
+      "pct_Macrophage": 0.8,
+      "pct_Other": 25.29,
+      "median_confidence": 0.9954
+    },
+    {
+      "query_type": "FAP",
+      "n": 660,
+      "pct_MuSC": 4.39,
+      "pct_Mature_muscle": 68.79,
+      "pct_Fibroblast": 17.58,
+      "pct_SMC_Pericyte": 0.0,
+      "pct_Endothelial": 0.61,
+      "pct_Macrophage": 0.45,
+      "pct_Other": 8.18,
+      "median_confidence": 0.9823
+    },
+    {
+      "query_type": "Fibroblast",
+      "n": 5677,
+      "pct_MuSC": 9.88,
+      "pct_Mature_muscle": 69.53,
+      "pct_Fibroblast": 14.36,
+      "pct_SMC_Pericyte": 0.42,
+      "pct_Endothelial": 0.09,
+      "pct_Macrophage": 1.22,
+      "pct_Other": 4.51,
+      "median_confidence": 0.9855
+    },
+    {
+      "query_type": "Macrophage",
+      "n": 872,
+      "pct_MuSC": 4.93,
+      "pct_Mature_muscle": 84.98,
+      "pct_Fibroblast": 0.57,
+      "pct_SMC_Pericyte": 0.11,
+      "pct_Endothelial": 0.11,
+      "pct_Macrophage": 8.49,
+      "pct_Other": 0.8,
+      "median_confidence": 0.9985
+    },
+    {
+      "query_type": "MuSC",
+      "n": 30567,
+      "pct_MuSC": 7.2,
+      "pct_Mature_muscle": 91.22,
+      "pct_Fibroblast": 0.84,
+      "pct_SMC_Pericyte": 0.0,
+      "pct_Endothelial": 0.02,
+      "pct_Macrophage": 0.19,
+      "pct_Other": 0.52,
+      "median_confidence": 0.9974
+    },
+    {
+      "query_type": "SMC_Pericyte",
+      "n": 2320,
+      "pct_MuSC": 30.47,
+      "pct_Mature_muscle": 58.41,
+      "pct_Fibroblast": 0.91,
+      "pct_SMC_Pericyte": 6.98,
+      "pct_Endothelial": 0.3,
+      "pct_Macrophage": 0.22,
+      "pct_Other": 2.72,
+      "median_confidence": 0.9971
+    },
+    {
+      "query_type": "Schwann",
+      "n": 1048,
+      "pct_MuSC": 4.87,
+      "pct_Mature_muscle": 91.41,
+      "pct_Fibroblast": 1.53,
+      "pct_SMC_Pericyte": 0.0,
+      "pct_Endothelial": 0.0,
+      "pct_Macrophage": 1.05,
+      "pct_Other": 1.15,
+      "median_confidence": 0.9988
+    },
+    {
+      "query_type": "Tenocyte",
+      "n": 1580,
+      "pct_MuSC": 7.78,
+      "pct_Mature_muscle": 81.9,
+      "pct_Fibroblast": 5.63,
+      "pct_SMC_Pericyte": 0.06,
+      "pct_Endothelial": 0.06,
+      "pct_Macrophage": 1.08,
+      "pct_Other": 3.48,
+      "median_confidence": 0.9949
+    }
+  ],
+  "elapsed_sec": 293.5
+}

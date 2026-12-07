@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these analysis artifacts, please cite this repository and the associated manuscript."
+title: "Reproducibility artifacts for GWAS-integrated single-nucleus analysis of human skeletal muscle"
+abstract: "Scripts, key result tables and manuscript sources for an exploratory ALM GWAS × skeletal-muscle snRNA/bulk integration study."
+authors:
+  - family-names: Yang
+    given-names: Yongxin
+    orcid: "https://orcid.org/0009-0004-9698-6552"
+    affiliation: "The Second Affiliated Hospital of Fujian University of Traditional Chinese Medicine, Fuzhou, China"
+version: 1.0.0
+date-released: "2026-12-07"
+url: "https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia"
+repository-code: "https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia"
+license: MIT
+keywords:
+  - sarcopenia
+  - appendicular lean mass
+  - GWAS
+  - single-nucleus RNA sequencing
+  - colocalization
