@@ -19,7 +19,7 @@ Full postal address: The Second Affiliated Hospital of Fujian University of Trad
 
 **Declaration of competing interests:** The author declares no competing interests. (A separate Declaration of Interest Statement is also uploaded, as required by the submission system.)
 
-**Data availability:** ALM GWAS summary statistics (GWAS Catalog accession GCST90000025) and all transcriptome datasets (GEO: GSE167186, GSE268953, GSE143704, GSE28422) are publicly available. All analysis code, cell-type annotations, gene sets, credible sets and intermediate tables are available in a public repository at https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia.
+**Data availability:** ALM GWAS summary statistics (GWAS Catalog accession GCST90000025) and all transcriptome datasets (GEO: GSE167186, GSE268953, GSE143704, GSE28422) are publicly available. All analysis code, cell-type annotations, gene sets, credible sets and intermediate tables are archived in a public repository with DOI https://doi.org/10.5281/zenodo.24943042 (GitHub mirror: https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia).
 
 **Ethics approval:** This study reanalysed publicly available, de-identified human data. No new data were collected from human participants; no new ethical approval or informed consent was required.
 
