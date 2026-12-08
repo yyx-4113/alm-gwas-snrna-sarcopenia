@@ -15,7 +15,7 @@ I submit the above Original Article for consideration in *Clinics*. This is a si
 **Why this matters clinically.** Sarcopenia is a treatable determinant of adverse outcomes in older people, yet the cell types through which its genetic risk operates have been unclear. This work narrows that question: it shows which non-contractile populations merit prioritisation in future, better-powered atlases with myonuclear coverage, and it locates a single colocalizing locus whose interpretation requires functional work. Claims about myofibres, about the causal cell type, and about an age-dependent training response are deliberately not made.
 
 **Declarations.**
-- **Ethics:** all analyses used publicly available, de-identified data (GEO: GSE167186, GSE268953, GSE143704, GSE28422; GWAS Catalog: GCST90000025); no new ethical approval was required.
+- **Ethics:** all analyses used publicly available, de-identified data (GEO: GSE167186, GSE143704, GSE28422; GSE268953 cited as published context only; GWAS Catalog: GCST90000025); no new ethical approval was required.
 - **Data availability:** all primary datasets are publicly available (accession URLs provided in the manuscript). All analysis code, cell-type annotations, gene sets, credible sets and intermediate tables are archived in a public repository with DOI https://doi.org/10.5281/zenodo.24943041 (GitHub mirror: https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia). No "available on request" arrangement is used.
 - **Funding:** none.
 - **Competing interests:** none declared (submitted as a separate Declaration of Interest Statement, as required).

@@ -6,8 +6,9 @@ Exploratory Perivascular–Stromal Cell Ranking and a Candidate Colocalizing Loc
 at SLC12A2-DT", submitted to *Clinics (São Paulo)*.
 
 Repository: https://github.com/yyx-4113/alm-gwas-snrna-sarcopenia
-Archived DOI: https://doi.org/10.5281/zenodo.24943041 (Zenodo record v1.0.2; the
-DOI is the preferred citation and the GitHub repository is a mirror).
+Archived DOI: https://doi.org/10.5281/zenodo.24943041 (concept DOI, always
+resolving to the latest Zenodo version; this tag is v1.0.4. The DOI is the
+preferred citation and the GitHub repository is a mirror).
 
 The study is an exploratory integration of appendicular lean mass (ALM) GWAS
 summary statistics with single-nucleus and bulk transcriptomes. All findings

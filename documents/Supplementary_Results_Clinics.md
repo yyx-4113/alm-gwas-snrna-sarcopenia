@@ -4,7 +4,7 @@ These analyses address three issues raised during external review: (i) whether t
 
 ## S1. Reference-based label transfer (De Micheli 2020 atlas)
 
-**Reference.** GSE143704 (De Micheli et al., 2020), human skeletal-muscle single-cell atlas. After the same QC used in the deposited study (percent_mito < 0.25, nCount_RNA > 300, nFeature_RNA > 200), 18,917 cells with `cell_annotation` labels remained, spanning 16 classes. Broad classes included two PAX7+ MuSC/progenitor classes (1,724 + 1,468 cells), three fibroblast classes, smooth muscle, pericytes, two endothelial classes, two macrophage classes, adipocytes, lymphoid cells, platelets, erythroblasts, and 256 ACTA1+ mature skeletal-muscle cells.
+**Reference.** GSE143704 (De Micheli et al., 2020), human skeletal-muscle single-cell atlas. For the reference cells only, we applied the deposited study's QC (percent_mito < 0.25, nCount_RNA > 300, nFeature_RNA > 200); query nuclei were filtered as in main Methods 2.2. A total of 18,917 labelled reference cells remained, spanning 16 classes. Broad classes included two PAX7+ MuSC/progenitor classes (1,724 + 1,468 cells), three fibroblast classes, smooth muscle, pericytes, two endothelial classes, two macrophage classes, adipocytes, lymphoid cells, platelets, erythroblasts, and 256 ACTA1+ mature skeletal-muscle cells.
 
 **Query.** The 44,941 GSE167186 nuclei were reconstructed from the 16 raw 10x matrices and matched to the deposited `cell_type2` labels by barcode. The shared gene panel contained 17,026 genes and 669 shared HVGs.
 
